@@ -1,0 +1,7 @@
+let array=[1,2,3,4,5]
+console.log(array)
+console.log(array[3])
+console.log(array.length)
+console.log(array[array.length-1])
+array.push(6)
+console.log(array)
